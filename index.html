@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comparador de Documentos & IA</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <h1>Panel de Comparación y Validación IA</h1>
+        <div class="file-selector">
+            <label for="file-input" class="btn-primary">Cargar Imagen / PDF</label>
+            <input type="file" id="file-input" accept="image/*, application/pdf">
+            <span id="file-name">Ningún archivo seleccionado</span>
+        </div>
+    </header>
+
+    <main class="comparator-container">
+        <section class="panel-left">
+            <h2><span class="icon">📝</span> Texto Generado (Editable)</h2>
+            <div class="textarea-container">
+                <textarea id="text-editor" readonly placeholder="El texto generado por la IA aparecerá aquí..."></textarea>
+            </div>
+        </section>
+
+        <section class="panel-right">
+            <h2><span class="icon">👁️</span> Archivo Original (Fotos/PDF)</h2>
+            <div id="preview-container" class="preview-container">
+                <p class="placeholder-text">Sube un archivo para visualizarlo aquí</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <button id="btn-retry" class="btn-action btn-retry" style="display:none;">🔄 Reintentar</button>
+        <button id="btn-edit" class="btn-action btn-secondary" disabled>Modificar Texto</button>
+        <button id="btn-confirm" class="btn-action btn-success" disabled>Confirmar Comparación</button>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
